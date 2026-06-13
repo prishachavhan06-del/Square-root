@@ -1,0 +1,6 @@
+{
+  "name": "Square Root Gelateria",
+  "description": "The beautiful, official web storefront and back-of-house operations dispatch for Square Root Gelateria. Built with rich live menu, custom interactive orders, and authentic Florentine branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
